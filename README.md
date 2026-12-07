@@ -2,7 +2,7 @@
 
 Personal portfolio for Alfian Rahman, rebuilt with Next.js and configured for static export to GitHub Pages.
 
-The `astrojs` branch preserves the previous Astro site. Development happens in `nextjs-redesign`; merge it into `master` when the Next.js site is approved.
+The `astrojs` branch preserves the previous Astro site. The `nextjs-redesign` branch is the active Next.js site and deploys to GitHub Pages.
 
 ## Local development
 
